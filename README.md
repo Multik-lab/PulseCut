@@ -4,15 +4,15 @@
 
 <br/><br/>
 
-<p><strong>Нативное Windows-приложение для AI-нарезки стримов и видео в Shorts / TikTok / Reels</strong><br/>
-с субтитрами, аудиодорожкой, нарезкой на части по 5 минут и автообновлением в один клик.</p>
+<p><strong>Native Windows desktop app for AI-powered stream & video clipping into Shorts, TikTok, and Reels</strong><br/>
+with animated subtitles, custom audio tracks, 5-minute part splitting, and one-click auto-updates.</p>
 
 <p>
   <a href="https://github.com/Multik-lab/PulseCut/releases/latest">
-    <img src="https://img.shields.io/github/v/release/Multik-lab/PulseCut?style=for-the-badge&color=AA0808&label=Версия" alt="Latest Release" />
+    <img src="https://img.shields.io/github/v/release/Multik-lab/PulseCut?style=for-the-badge&color=AA0808&label=Version" alt="Latest Release" />
   </a>
   <a href="https://github.com/Multik-lab/PulseCut/releases">
-    <img src="https://img.shields.io/github/downloads/Multik-lab/PulseCut/total?style=for-the-badge&color=FF2A85&label=Скачиваний" alt="Downloads" />
+    <img src="https://img.shields.io/github/downloads/Multik-lab/PulseCut/total?style=for-the-badge&color=FF2A85&label=Downloads" alt="Downloads" />
   </a>
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11" />
   <img src="https://img.shields.io/badge/Tauri%20v2-Rust%20%2B%20FFmpeg-FF6B35?style=for-the-badge&logo=rust&logoColor=white" alt="Tauri v2 + Rust" />
@@ -21,38 +21,38 @@
 <br/>
 
 <a href="https://github.com/Multik-lab/PulseCut/releases/latest/download/PulseCut_Setup.exe">
-  <img src="https://img.shields.io/badge/%E2%AC%87%20%20Скачать%20PulseCut%20для%20Windows%20(.exe)-AA0808?style=for-the-badge" height="44" alt="Скачать PulseCut для Windows" />
+  <img src="https://img.shields.io/badge/%E2%AC%87%20%20Download%20PulseCut%20for%20Windows%20(.exe)-AA0808?style=for-the-badge" height="44" alt="Download PulseCut for Windows" />
 </a>
 
 <br/><br/>
-<sub>Всё включено: <code>PulseCut.exe</code>, <code>FFmpeg</code> и <code>yt-dlp</code> уже внутри установщика. Без браузера, консоли и лишних зависимостей.</sub>
+<sub>All-in-one installer: <code>PulseCut.exe</code>, <code>FFmpeg</code>, and <code>yt-dlp</code> are bundled inside. No browser tabs, no console window, no extra setup.</sub>
 
 </div>
 
 <br/>
 
-## Возможности
+## Features
 
-| Модуль | Что умеет |
+| Module | What It Does |
 | :--- | :--- |
-| **Студия (AI-поиск моментов)** | Скачивание видео с YouTube / Twitch / Rutube / TikTok / VK или загрузка с ПК, настройка длительности нарезки (`Авто` или от `1 с` до `10 мин`), поиск лучших моментов по смыслу через **Groq** (`gpt-oss-120b` / `qwen3.8-27b`), OpenRouter, Ollama или Gemini. |
-| **Субтитры нового уровня** | Распознавание речи через **Deepgram Nova-3** или бесплатный **Whisper Large v3 Turbo**, 3 стиля (с тенью, заливка по слову, неон), эффекты появления, выбор количества слов (`1–5`), цвет и высота с точным вжиганием в MP4. |
-| **Части (по 5 минут)** | Автоматическая нарезка длинных видео и стримов на равные части (3 / 5 / 10 мин) с редактируемой надписью `ЧАСТЬ N`, которую можно перетаскивать мышкой прямо по кадру, и пакетным экспортом всех частей. |
-| **Редактор** | Своя аудиодорожка (музыка / озвучка) с отдельной громкостью и миксом в итоговый MP4, 6 стилей своего текста, удаление тишины в один клик (`Без пауз`), авто-кадр 60 FPS, форматы `9:16`, `16:9`, `4:5`, `1:1` и безопасные зоны соцсетей. |
-| **Дизайн и темы** | Светлая и тёмная темы с живым анимированным фоном или своим фото, режим **«Прозрачные окна»** с регулировкой прозрачности, настройка блюра и RGB-палитра интерфейса. |
-| **Автообновления** | Встроенная проверка новых версий из GitHub Releases — приложение само скачивает свежий `PulseCut.exe`, обновляется и перезапускается. |
+| **Studio (AI Moment Finder)** | Download videos from YouTube, Twitch, Rutube, TikTok, or VK — or upload local files. Set custom clip length (`Auto` or `1s – 10m`) and detect highlight moments semantically with **Groq** (`gpt-oss-120b` / `qwen3.8-27b`), OpenRouter, Ollama, or Gemini. |
+| **Dynamic Subtitles** | Accurate speech-to-text via **Deepgram Nova-3** or free **Whisper Large v3 Turbo**. Includes 3 subtitle styles (Bold Shadow, Word Highlight, Neon), entrance animations, configurable words per cue (`1–5`), custom RGB color, height, and exact FFmpeg `.ass` burn-in. |
+| **5-Minute Parts Slicer** | Automatically split long videos and streams into equal 3 / 5 / 10-minute parts with an editable, mouse-draggable `PART N` overlay and one-click batch MP4 export. |
+| **Multi-Track Editor** | Add custom background music/audio with independent volume mixing into MP4, 6 custom text styles, one-click silence jump-cuts, 60 FPS auto-framing, `9:16` / `16:9` / `4:5` / `1:1` formats, and TikTok / Shorts / Reels safe-zone guides. |
+| **Themes & Glass Mode** | Full Light & Dark themes with animated wallpapers or custom images, toggleable **Transparent Windows** glass mode with live opacity & blur sliders, and an interactive RGB accent picker. |
+| **In-App Auto-Updates** | Built-in GitHub Releases checker — downloads the latest `PulseCut.exe`, updates in place, and relaunches automatically. |
 
 <br/>
 
-## Как начать за 1 минуту
+## Quick Start
 
-1. Скачай и запусти **[PulseCut_Setup.exe](https://github.com/Multik-lab/PulseCut/releases/latest/download/PulseCut_Setup.exe)** — права администратора не требуются.
-2. Открой **PulseCut** с рабочего стола и нажми на иконку шестерни (правый верхний угол).
-3. Для AI-поиска моментов и субтитров нажми **«Создать ключ →»** рядом с **Groq** (бесплатно, без карты) и/или **Deepgram** ($200 стартовый баланс) и вставь ключи.
-4. Загрузи видео или вставь ссылку во вкладке **«Студия»** — готово!
+1. Download and run **[PulseCut_Setup.exe](https://github.com/Multik-lab/PulseCut/releases/latest/download/PulseCut_Setup.exe)** (no administrator rights required).
+2. Open **PulseCut** from your Desktop and click the gear icon in the top-right corner.
+3. Click **Create Key →** next to **Groq** (free, no credit card) and/or **Deepgram** ($200 free starter credit) and paste your API keys.
+4. Drop a video file or paste a link in **Studio** and start clipping!
 
 <br/>
 
 <div align="center">
-  <sub>Сделано на Rust + Tauri v2 + FFmpeg · <a href="https://github.com/Multik-lab/PulseCut/releases">Все релизы</a></sub>
+  <sub>Built with Rust + Tauri v2 + FFmpeg · <a href="https://github.com/Multik-lab/PulseCut/releases">All Releases</a></sub>
 </div>
