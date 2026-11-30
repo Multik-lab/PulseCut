@@ -5,7 +5,7 @@
 <br/><br/>
 
 <p><strong>Native Windows desktop app for AI-powered stream & video clipping into Shorts, TikTok, and Reels</strong><br/>
-with animated subtitles, custom audio tracks, 5-minute part splitting, and one-click auto-updates.</p>
+with animated subtitles, custom audio tracks, 5-minute part splitting.</p>
 
 <p>
   <a href="https://github.com/Multik-lab/PulseCut/releases/latest">
